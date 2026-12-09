@@ -1,0 +1,85 @@
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080808;
+ color:#fff;
+ font-family:Arial,sans-serif;
+ min-height:100vh
+}
+header{
+ height:75px;
+ padding:12px 6%;
+ display:flex;
+ align-items:center;
+ gap:12px;
+ border-bottom:1px solid #333
+}
+.logo{
+ width:45px;height:45px;
+ border-radius:14px;
+ background:#fff;
+ color:#080808;
+ display:grid;
+ place-items:center;
+ font-size:27px;
+ font-weight:bold
+}
+.brand{font-size:26px;font-weight:900;letter-spacing:2px}
+.tag{color:#999;font-size:11px}
+main{max-width:900px;margin:65px auto;padding:20px;text-align:center}
+h1{font-size:52px;margin:10px 0}
+.purple{color:#fff}
+.subtitle{color:#aaa;margin-bottom:30px}
+.search{
+ display:flex;
+ background:#191919;
+ border:1px solid #555;
+ border-radius:17px;
+ padding:8px;
+ gap:8px
+}
+.search input{
+ flex:1;min-width:0;background:transparent;
+ border:0;outline:0;color:white;
+ padding:12px;font-size:16px
+}
+button{
+ background:#fff;color:#080808;
+ border:0;border-radius:12px;
+ padding:13px 19px;font-weight:bold;
+ cursor:pointer
+}
+button:hover{background:#ccc}
+.ai{
+ margin-top:28px;
+ background:#171717;
+ border:1px solid #444;
+ border-radius:20px;
+ padding:23px;text-align:left
+}
+.ai h2{margin:0 0 8px}
+.ai p,.small{color:#aaa;font-size:13px}
+.apps{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+ gap:12px;margin-top:35px
+}
+.app{
+ background:#191919;padding:18px 8px;
+ border:1px solid #444;border-radius:15px;
+ color:white;text-decoration:none
+}
+.app span{display:block;font-size:27px;margin-bottom:8px}
+.app:hover{background:#303030;border-color:#fff}
+#results{margin-top:30px;text-align:left}
+.result{padding:16px 0;border-bottom:1px solid #333}
+.result a{color:#fff;font-size:18px}
+.result p{color:#aaa;line-height:1.5;font-size:14px}
+#browser{display:none;margin-top:25px;text-align:left}
+#browser iframe{
+ width:100%;height:65vh;background:white;
+ border:1px solid #555;border-radius:12px
+}
+#browser button{margin-bottom:10px}
+footer{color:#777;text-align:center;padding:35px;font-size:12px}
